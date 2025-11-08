@@ -1,0 +1,9 @@
+# Compilados
+bin/
+obj/
+
+# Arquivos temporários
+*.user
+*.suo
+*.vs/
+.vscode/
